@@ -1,0 +1,10 @@
+name: CursedCodes
+version: '2.0'
+
+main: me.cucumber.Main
+api-version: '1.21'
+commands:
+  code:
+    description: 'хуй пизда'
+  viewcodestats:
+    description: 'еще 1 пизда'
